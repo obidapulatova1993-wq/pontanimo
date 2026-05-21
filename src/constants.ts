@@ -1,0 +1,22 @@
+export const PROFESSIONS = [
+  "Shifokor (Doctor)",
+  "O'qituvchi (Teacher)",
+  "O't o'chiruvchi (Firefighter)",
+  "Oshpaz (Chef)",
+  "Uchuvchi (Pilot)",
+  "Politsiyachi (Police Officer)",
+  "Raqqos (Dancer)",
+  "Rassom (Artist)",
+  "Quruvchi (Builder)",
+  "Sartarosh (Barber)",
+  "Haydovchi (Driver)",
+  "Astronavt (Astronaut)",
+  "Futbolchi (Footballer)",
+  "Sotuvchi (Seller)",
+  "Bog'bon (Gardener)",
+  "Tikuvchi (Tailor)",
+  "Musiqachi (Musician)",
+  "Fotograf (Photographer)",
+  "Veterinar (Veterinarian)",
+  "Arxeolog (Archaeologist)"
+];
